@@ -28,7 +28,7 @@ public class CashbackHackServiceTest {
 
         CashbackHackService service = new CashbackHackService();
 
-        // Входные данные: пользователь уже потратил 1000 рублей
+        // Входные данные: пользователь уже потратил 1000   рублей
         int amount = 1000;
 
         // Вызываем тестируемый метод
